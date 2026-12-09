@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+pharos.db*
+snapshots/
+.streamlit/secrets.toml
+*.mp4
+.venv/

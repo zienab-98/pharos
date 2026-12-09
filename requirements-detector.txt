@@ -1,0 +1,4 @@
+# Only for detector.py (heavy). Install on your laptop, NOT on the cloud:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+ultralytics
+opencv-python
